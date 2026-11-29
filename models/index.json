@@ -1,0 +1,24 @@
+{
+  "librosa_data_dir": "models/librosa",
+  "resampy_data_dir": "models/resampy",
+  "examples": {
+    "vibeace": "Kevin_MacLeod_-_Vibe_Ace.ogg",
+    "choice": "admiralbob77_-_Choice_-_Drum-bass.ogg",
+    "nutcracker": "Kevin_MacLeod_-_P_I_Tchaikovsky_Dance_of_the_Sugar_Plum_Fairy.ogg",
+    "brahms": "Hungarian_Dance_number_5_-_Allegro_in_F_sharp_minor_(string_orchestra).ogg",
+    "trumpet": "sorohanro_-_solo-trumpet-06.ogg",
+    "fishin": "Karissa_Hobbs_-_Lets_Go_Fishin.ogg",
+    "sweetwaltz": "147793__setuniman__sweet-waltz-0i-22mi.ogg",
+    "humpback": "glacier-bay-humpback.ogg",
+    "libri1": "5703-47212-0000.ogg",
+    "libri2": "3436-172162-0000.ogg",
+    "pistachio": "442789__lena-orsa__happy-music-pistachio-ice-cream-ragtime.ogg",
+    "robin": "456440__inspectorj__bird-whistling-robin-single-13.ogg",
+    "libri3": "198-209-0000.ogg"
+  },
+  "resampy_filters": [
+    "models/resampy/kaiser_best.npz",
+    "models/resampy/kaiser_fast.npz"
+  ],
+  "notes": "Local audio examples and resampling filter tables. No Hugging Face, safetensors, or pickle files."
+}
